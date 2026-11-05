@@ -11,6 +11,7 @@
 | 技能 | 版本 | 说明 |
 |------|------|------|
 | [poetry-folk-adaptation](creative/poetry-folk-adaptation/) | 1.0.0 | 古诗词新民谣改编：将古典诗词改编成成名曲水准的现代新民谣——完整歌词、曲风卡与 AI 音乐 Prompt，承五家笔法，支持单曲/专辑企划 |
+| [html-animation-video](creative/html-animation-video/) | 1.0.0 | HTML 动画生成：任意主题 × 29 种视觉风格（复古拼贴/Synthwave/水墨/木刻/ASCII/等轴测/粒子/玻璃拟态等），按 1920×1080、30fps、8 秒规格交付零依赖单文件源码，可选渲染 MP4；按风格路由 HTML/CSS、Canvas 2D、Three.js、WebGL Shader 技术栈 |
 
 ### 🎓 教育类（education/）
 
@@ -28,12 +29,17 @@ skills/
 ├── README.md
 ├── LICENSE
 ├── creative/                       # 创意类技能
-│   └── poetry-folk-adaptation/     # 古诗词新民谣改编
-│       ├── SKILL.md
-│       └── references/
-│           ├── lyric-craft.md      # 填词技艺：五家笔法、钩子技法、语言美学
-│           ├── music-style.md      # 新民谣曲风库与 AI 音乐 prompt 写法
-│           └── exemplars.md        # 典范作品全文与逐段拆解
+│   ├── poetry-folk-adaptation/     # 古诗词新民谣改编
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── lyric-craft.md      # 填词技艺：五家笔法、钩子技法、语言美学
+│   │       ├── music-style.md      # 新民谣曲风库与 AI 音乐 prompt 写法
+│   │       └── exemplars.md        # 典范作品全文与逐段拆解
+│   └── html-animation-video/       # HTML 动画生成（29 种风格 → 1080p 成片）
+│       ├── SKILL.md                # 触发条件 + 执行流程 + 风格→技术栈路由表
+│       └── assets/
+│           ├── README.md           # 29 种风格档案：画面要点 + 硬约束 + 避雷清单 + 渲染章节
+│           └── RENDER.md           # MP4 渲染指南（playwright/ffmpeg 录制方案）
 └── education/                      # 教育类技能
     ├── chaoxing-mcp-oauth/         # 超星智雅 MCP 一键接入
     │   ├── SKILL.md
@@ -79,8 +85,8 @@ skills/
 
 ### 方式一：技能市场
 
-- **SkillHub**：搜索「古诗词新民谣改编」或 `poetry-folk-adaptation`；`chaoxing-mcp-oauth`；`knowledge-card-generator`；`visual-interactive-courseware`
-- **ClawHub**：搜索 `poetry-folk-adaptation`、`chaoxing-mcp-oauth`、`knowledge-card-generator`、`visual-interactive-courseware`
+- **SkillHub**：搜索「古诗词新民谣改编」或 `poetry-folk-adaptation`；`chaoxing-mcp-oauth`；`knowledge-card-generator`；`visual-interactive-courseware`；`html-animation-video`
+- **ClawHub**：搜索 `poetry-folk-adaptation`、`chaoxing-mcp-oauth`、`knowledge-card-generator`、`visual-interactive-courseware`、`html-animation-video`
 
 ### 方式二：手动安装
 
@@ -91,8 +97,17 @@ git clone https://github.com/Erich1566/skills.git
 # 将技能目录复制/链接到 Agent 的技能目录
 # WorkBuddy: ~/.workbuddy/skills/
 cp -r skills/creative/poetry-folk-adaptation ~/.workbuddy/skills/
+cp -r skills/creative/html-animation-video ~/.workbuddy/skills/
 cp -r skills/education/chaoxing-mcp-oauth ~/.workbuddy/skills/
 ```
+
+### html-animation-video 快速上手
+
+对 Agent 说「用 HTML 动画做一个 XXX（主题），风格要 YYY」即可。要点：
+
+- 主题给了但风格没选 → Agent 会按主题气质推荐 2–3 个风格等你确认
+- 默认规格：1920×1080、30fps、8 秒、单文件 `index.html` 零外部依赖
+- 要 MP4 成片 → 明确说「渲染成 MP4」，按 `assets/RENDER.md` 录制
 
 ### chaoxing-mcp-oauth 快速上手
 
