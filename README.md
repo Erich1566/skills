@@ -22,6 +22,12 @@
 | [visual-interactive-courseware](education/visual-interactive-courseware/) | 1.2.2 | 可视化交互课件：把教材知识点做成单文件 HTML 交互课件（应用级外壳+滑块实时仿真+电影感质感+画布漫游/镜头联动），支持 3D 增强通道（Blender 建模→GLB 交互幕/仿真视频，three.js 构建期静态打包零 fetch），覆盖生物/历史/地理/物理等多学科，含自动审核脚本与教师说明 |
 | [sim3d-webgl-training](education/sim3d-webgl-training/) | 2.0.0 | 3D虚拟仿真实训系统生成器：零依赖单文件 WebGL2 PBR 渲染（双画布+GGX+ACES）+ 6 类程序化 CAD 曲面 + 3D 关节技师 + 四维教学闭环（结构拆解/原理仿真/SOP 工卡/排故考核）；v2.0 起 SIM_CONFIG 数据驱动架构（部件规格/可测电气值/工卡分值/故障盲考/工况/相机/限位单源配置）+ 虚拟仪器矩阵（万用表 4 模式/示波器/能力雷达）+ 遥测条，内置内容密度审核脚本 |
 
+### 🛠️ 生产力类（productivity/）
+
+| 技能 | 版本 | 说明 |
+|------|------|------|
+| [drawio-model-diagram](productivity/drawio-model-diagram/) | 1.1.0 | draw.io 模型图制作：手写 drawio XML 制作管理模型图（SWOT/SMART/OKR/艾森豪威尔/贝尔宾），桌面版 CLI 高清导出 PNG；含环境准备引导（drawio.com 桌面版 + MCP 配置 + 连接器信任确认）、结构选择方法论（内容决定形式拒绝同质化）、中文渲染五大避坑（双重转义/fontSize 静默失败/罗马数字字体回退/裁边/字号冲突）、手机可读字号规范；附五张成品示例图 |
+
 ## 目录结构
 
 ```
@@ -79,14 +85,20 @@ skills/
         └── scripts/
             ├── audit_courseware.py  # 自动审核（10 项检查，≥90 分可交付）
             └── bundle_3d.py         # three.js 静态打包（沙箱/file:// 零 fetch，v1.2.2 新增）
+└── productivity/                   # 生产力类技能
+    └── drawio-model-diagram/       # draw.io 模型图制作
+        ├── SKILL.md                # 环境准备引导 + 工作流 + 中文渲染五大避坑 + 手机字号规范
+        ├── README.md               # 发布说明（内嵌五张成品示例图）
+        └── assets/
+            └── examples/           # 成品示例：SWOT/SMART/OKR/贝尔宾/艾森豪威尔 PNG
 ```
 
 ## 安装使用
 
 ### 方式一：技能市场
 
-- **SkillHub**：搜索「古诗词新民谣改编」或 `poetry-folk-adaptation`；`chaoxing-mcp-oauth`；`knowledge-card-generator`；`visual-interactive-courseware`；`html-animation-video`
-- **ClawHub**：搜索 `poetry-folk-adaptation`、`chaoxing-mcp-oauth`、`knowledge-card-generator`、`visual-interactive-courseware`、`html-animation-video`
+- **SkillHub**：搜索「古诗词新民谣改编」或 `poetry-folk-adaptation`；`chaoxing-mcp-oauth`；`knowledge-card-generator`；`visual-interactive-courseware`；`html-animation-video`；`drawio-model-diagram`
+- **ClawHub**：搜索 `poetry-folk-adaptation`、`chaoxing-mcp-oauth`、`knowledge-card-generator`、`visual-interactive-courseware`、`html-animation-video`、`drawio-model-diagram`
 
 ### 方式二：手动安装
 
